@@ -41,7 +41,8 @@ jobs:
           assert raw.startswith('BEGIN:VCALENDAR') and raw.rstrip().endswith('END:VCALENDAR')
           assert 100 <= len(events) <= 10000
           assert all(re.search(r'^DESCRIPTION:.+', event, re.M) for event in events)
-          assert not re.search(r'^SUMMARY:[一二三四五六七八九九]九', raw, re.M)
+          assert 'X-WR-CALNAME:节日与公共事件补充' in raw
+          assert set(re.findall(r'^SUMMARY:([一二三四五六七八九])九·冬$', raw, re.M)) == set('一二三四五六七八九')
           print('Validated public events:', len(events))
           PY
       - uses: actions/upload-pages-artifact@v4
