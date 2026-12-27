@@ -1,0 +1,52 @@
+name: Publish public calendar
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: calendar-pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - name: Fetch and validate public calendar
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p public
+          cp index.html LICENSE source.ics generator.mjs public/
+          curl --fail --silent --show-error --retry 3 --max-time 30 'https://holiday-supplement-no-nine.consideratenacre2048.chatgpt.site/calendar.ics' -o public/calendar.ics
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          raw = Path('public/calendar.ics').read_text(encoding='utf-8')
+          raw = re.sub(r'\n[ \t]', '', raw)
+          events = re.findall(r'BEGIN:VEVENT\n[\s\S]*?\nEND:VEVENT', raw)
+          assert raw.startswith('BEGIN:VCALENDAR') and raw.rstrip().endswith('END:VCALENDAR')
+          assert 100 <= len(events) <= 10000
+          assert all(re.search(r'^DESCRIPTION:.+', event, re.M) for event in events)
+          assert not re.search(r'^SUMMARY:[一二三四五六七八九九]九', raw, re.M)
+          print('Validated public events:', len(events))
+          PY
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: public
+      - name: Deploy calendar
+        id: deployment
+        uses: actions/deploy-pages@v4
