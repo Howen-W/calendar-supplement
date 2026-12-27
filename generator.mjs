@@ -60,9 +60,6 @@ const entertainment=[
  ["gamescom-onl-2027","科隆游戏展开幕之夜 ONL","20270824","20270825","https://www.gamescom.global/en/program/onl","8月24日德国当地晚间举行；北京时间通常为25日凌晨，具体时间待公布。"],
  ["tgs-2027","东京电玩展 TGS","20270916","20270921","https://www.tgs.cesa.or.jp/2026/en","日本当地9月16至20日；主办方公布的暂定展期。",true,true],
  ["chinajoy-2027","中国国际数码互动娱乐展 ChinaJoy","20270728","20270803","https://weibo.com/2/detail/5359039309153174","上海新国际博览中心；商务展7月28至30日，公众相关展区7月30至8月2日。"],
- ["steam-winter-2026","Steam 冬季特卖","20261217T180000Z","20270104T180000Z","https://partner.steamgames.com/doc/marketing/upcoming_events","美国太平洋时间12月17至1月4日10点；中国时间12月18日02:00至1月5日02:00。",false],
- ["steam-spring-2027","Steam 春季特卖","20270318","20270326","https://partner.steamgames.com/doc/marketing/upcoming_events","美国太平洋当地3月18至25日；具体开始与结束时刻以商店为准。"],
- ["steam-summer-2027","Steam 夏季特卖","20270624","20270709","https://partner.steamgames.com/doc/marketing/upcoming_events","美国太平洋当地6月24日至7月8日；具体开始与结束时刻以商店为准。"],
  ["steam-next-june-2027","Steam 新品节 Next Fest","20270614T170000Z","20270621T170000Z","https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/june_2027","中国时间6月15日01:00至6月22日01:00；原定2月新品节已取消。",false],
  ["cannes-2027","戛纳国际电影节","20270511","20270523","https://www.festival-cannes.com/en/","法国当地5月11至22日，第80届。"],
  ["venice-2027","威尼斯国际电影节","20270901","20270912","https://www.labiennale.org/en/cinema/2027","意大利当地9月1至11日，第84届。"],
@@ -77,7 +74,7 @@ const entertainment=[
 const awaiting=[
  ["TGA 年度游戏大奖","2027年确切日期待官方发布","https://thegameawards.com/"],
  ["夏日游戏节 Summer Game Fest","2027年确切日期待官方发布","https://www.summergamefest.com/"],
- ["Steam 秋季／冬季特卖、后续新品节","具体日期待公布；2027年2月新品节已取消","https://partner.steamgames.com/doc/marketing/upcoming_events"],
+ ["Steam 后续新品节","具体日期待公布；2027年2月新品节已取消","https://partner.steamgames.com/doc/marketing/upcoming_events"],
  ["上海国际电影节","2027年6月举行，具体日程待公布","https://www.siff.com/"],
  ["Unreal Fest","西雅图6月14日当周、首尔8月、上海10月、斯德哥尔摩11月、东京12月；具体起止日期待公布","https://www.unrealengine.com/unreal-fest?lang=en-US"]
 ];
@@ -134,9 +131,6 @@ const descriptions={
  "科隆游戏展开幕之夜 ONL":"Gamescom重要线上发布会，集中展示新游戏预告、首发消息与开发团队动态。",
  "东京电玩展 TGS":"日本大型游戏产业展会，集中展示主机、移动游戏、独立游戏和日本游戏文化。",
  "中国国际数码互动娱乐展 ChinaJoy":"中国大型数字娱乐展会，涵盖游戏试玩、动漫、潮玩、技术和行业交流。",
- "Steam 冬季特卖":"Steam平台冬季大型折扣活动，适合查看愿望单和游戏优惠。",
- "Steam 春季特卖":"Steam平台春季大型折扣活动，适合查看愿望单和游戏优惠。",
- "Steam 夏季特卖":"Steam平台夏季大型折扣活动，适合查看愿望单和游戏优惠。",
  "Steam 新品节 Next Fest":"Steam未发行游戏体验活动，可试玩公开Demo、观看制作团队直播并发掘独立与新作。",
  "戛纳国际电影节":"法国国际电影节，主竞赛最高奖为金棕榈奖，也是国际电影发行交易和艺术电影的重要平台。",
  "威尼斯国际电影节":"意大利国际电影节，主竞赛最高奖为金狮奖，关注世界电影创作与艺术探索。",
@@ -171,6 +165,8 @@ function annotateEvent(b){
  const tail=old?"\\n\\n"+old:"";
  let out=b.replace(/^DESCRIPTION(?:;[^:]*)?:.*\n?/gm,"");
  out=out.replace(/^LAST-MODIFIED(?:;[^:]*)?:.*\n?/gm,"");
+ // Add a stable UTC creation stamp only to inherited records that lack it.
+ if(!/^DTSTAMP(?:;[^:]*)?:/m.test(out))out=out.replace(/\nEND:VEVENT$/,"\nDTSTAMP:20261227T085400Z\nEND:VEVENT");
  return out.replace(/\nEND:VEVENT$/,"\nDESCRIPTION:"+icsEscape(intro)+tail+"\nLAST-MODIFIED:"+(nine(t)?"20261227T052600Z":traditionMeta.some(x=>x[1]===t)?"20261227T044300Z":"20261227T043700Z")+"\nEND:VEVENT");
 }
 function foldIcs(s){
