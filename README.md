@@ -1,6 +1,6 @@
 # 节日与公共事件补充
 
-公开、只读的中国大陆节日、传统民俗、财经、游戏影视及行业技术活动补充订阅。无个人信息，保留苹果官方节日日历，保留数九及去除重复节日。每项日程附中文说明。
+公开、只读的中国大陆节日、传统民俗、财经、游戏影视及行业技术活动补充订阅。无个人信息，保留苹果官方节日日历，保留数九及去除重复节日。每项日程附中文说明。跨多日活动只在开始当天显示，完整展期保留在备注里。
 
 - 订阅：https://howen-w.github.io/calendar-supplement/calendar.ics
 - 原始来源：WillSat/FixCalendar（https://github.com/WillSat/fixcalendar，GPL-3.0），原始数据见 source.ics。

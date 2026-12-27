@@ -2431,15 +2431,17 @@ UID:fed-strategy-2027@holiday-supplement-no-nine
 DTSTAMP:20261227T034500Z
 SUMMARY:美联储货币政策策略讨论会议
 DTSTART;VALUE=DATE:20271026
-DTEND;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271027
+SEQUENCE:1
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 URL:https://www.federalreserve.gov/newsevents/pressreleases/monetary2026111
  2a.htm
 DESCRIPTION:FOMC讨论货币政策框架与长期策略；本次不是常
  规利率决议。\n\n本次会议专门讨论货币政策战略，不列
- 为利率决议。当地会议日期。
-LAST-MODIFIED:20261227T043700Z
+ 为利率决议。当地会议日期。 日历仅标记开始当天，完
+ 整活动起止日期见上文。
+LAST-MODIFIED:20261227T090000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:fed-2028-01@holiday-supplement-no-nine
@@ -2641,14 +2643,16 @@ UID:annecy-2027@holiday-supplement-no-nine
 DTSTAMP:20261227T034500Z
 SUMMARY:昂西国际动画电影节
 DTSTART;VALUE=DATE:20270613
-DTEND;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270614
+SEQUENCE:1
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.annecyfestival.com/en/news/destination-annecy-2027
 DESCRIPTION:法国昂西举办的国际动画电影节，展映动画长短
  片、剧集及实验作品，并交流动画制作与发行。\n\n法国
- 当地日期6月13日至19日。
-LAST-MODIFIED:20261227T043700Z
+ 当地日期6月13日至19日。 日历仅标记开始当天，完整活
+ 动起止日期见上文。
+LAST-MODIFIED:20261227T090000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:oscars-99@holiday-supplement-no-nine
@@ -2685,14 +2689,16 @@ UID:gamescom-2027@holiday-supplement-no-nine
 DTSTAMP:20261227T034500Z
 SUMMARY:科隆游戏展 Gamescom
 DTSTART;VALUE=DATE:20270823
-DTEND;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270824
+SEQUENCE:1
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.gamescom.global/en
 DESCRIPTION:欧洲大型游戏行业展会，展示新作、试玩、开发
  者交流和行业趋势。\n\n德国科隆举行。8月23至24日为开
- 发者活动，25日商务媒体日，26至29日公众展。
-LAST-MODIFIED:20261227T043700Z
+ 发者活动，25日商务媒体日，26至29日公众展。 日历仅标
+ 记开始当天，完整活动起止日期见上文。
+LAST-MODIFIED:20261227T090000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:gamescom-onl-2027@holiday-supplement-no-nine
@@ -2713,85 +2719,144 @@ UID:tgs-2027@holiday-supplement-no-nine
 DTSTAMP:20261227T034500Z
 SUMMARY:东京电玩展 TGS
 DTSTART;VALUE=DATE:20270916
-DTEND;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270917
+SEQUENCE:1
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 URL:https://www.tgs.cesa.or.jp/2026/en
 DESCRIPTION:日本大型游戏产业展会，集中展示主机、移动游
  戏、独立游戏和日本游戏文化。\n\n日本当地9月16至20日
- ；主办方公布的暂定展期。
-LAST-MODIFIED:20261227T043700Z
+ ；主办方公布的暂定展期。 日历仅标记开始当天，完整
+ 活动起止日期见上文。
+LAST-MODIFIED:20261227T090000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:chinajoy-2027@holiday-supplement-no-nine
 DTSTAMP:20261227T034500Z
 SUMMARY:中国国际数码互动娱乐展 ChinaJoy
 DTSTART;VALUE=DATE:20270728
-DTEND;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270729
+SEQUENCE:1
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://weibo.com/2/detail/5359039309153174
 DESCRIPTION:中国大型数字娱乐展会，涵盖游戏试玩、动漫、
  潮玩、技术和行业交流。\n\n上海新国际博览中心；商务
- 展7月28至30日，公众相关展区7月30至8月2日。
-LAST-MODIFIED:20261227T043700Z
+ 展7月28至30日，公众相关展区7月30至8月2日。 日历仅标记
+ 开始当天，完整活动起止日期见上文。
+LAST-MODIFIED:20261227T090000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-winter-2026@holiday-supplement-no-nine
+DTSTAMP:20261227T034500Z
+SUMMARY:Steam 冬季特卖
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://partner.steamgames.com/doc/marketing/upcoming_events
+DESCRIPTION:Steam平台冬季大型折扣活动，适合查看愿望单和
+ 游戏优惠。\n\n美国太平洋时间12月17至1月4日10点；中国
+ 时间12月18日02:00至1月5日02:00。 日历仅标记开始当天，完
+ 整活动起止日期见上文。
+LAST-MODIFIED:20261227T090000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-spring-2027@holiday-supplement-no-nine
+DTSTAMP:20261227T034500Z
+SUMMARY:Steam 春季特卖
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://partner.steamgames.com/doc/marketing/upcoming_events
+DESCRIPTION:Steam平台春季大型折扣活动，适合查看愿望单和
+ 游戏优惠。\n\n美国太平洋当地3月18至25日；具体开始与
+ 结束时刻以商店为准。 日历仅标记开始当天，完整活动
+ 起止日期见上文。
+LAST-MODIFIED:20261227T090000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-summer-2027@holiday-supplement-no-nine
+DTSTAMP:20261227T034500Z
+SUMMARY:Steam 夏季特卖
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://partner.steamgames.com/doc/marketing/upcoming_events
+DESCRIPTION:Steam平台夏季大型折扣活动，适合查看愿望单和
+ 游戏优惠。\n\n美国太平洋当地6月24日至7月8日；具体开
+ 始与结束时刻以商店为准。 日历仅标记开始当天，完整
+ 活动起止日期见上文。
+LAST-MODIFIED:20261227T090000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-next-june-2027@holiday-supplement-no-nine
 DTSTAMP:20261227T034500Z
 SUMMARY:Steam 新品节 Next Fest
-DTSTART:20270614T170000Z
-DTEND:20270621T170000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SEQUENCE:1
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/j
  une_2027
 DESCRIPTION:Steam未发行游戏体验活动，可试玩公开Demo、观看
  制作团队直播并发掘独立与新作。\n\n中国时间6月15日01:0
- 0至6月22日01:00；原定2月新品节已取消。
-LAST-MODIFIED:20261227T043700Z
+ 0至6月22日01:00；原定2月新品节已取消。 日历仅标记开始
+ 当天，完整活动起止日期见上文。
+LAST-MODIFIED:20261227T090000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:cannes-2027@holiday-supplement-no-nine
 DTSTAMP:20261227T034500Z
 SUMMARY:戛纳国际电影节
 DTSTART;VALUE=DATE:20270511
-DTEND;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270512
+SEQUENCE:1
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.festival-cannes.com/en/
 DESCRIPTION:法国国际电影节，主竞赛最高奖为金棕榈奖，也
  是国际电影发行交易和艺术电影的重要平台。\n\n法国当
- 地5月11至22日，第80届。
-LAST-MODIFIED:20261227T043700Z
+ 地5月11至22日，第80届。 日历仅标记开始当天，完整活动
+ 起止日期见上文。
+LAST-MODIFIED:20261227T090000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:venice-2027@holiday-supplement-no-nine
 DTSTAMP:20261227T034500Z
 SUMMARY:威尼斯国际电影节
 DTSTART;VALUE=DATE:20270901
-DTEND;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270902
+SEQUENCE:1
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.labiennale.org/en/cinema/2027
 DESCRIPTION:意大利国际电影节，主竞赛最高奖为金狮奖，关
  注世界电影创作与艺术探索。\n\n意大利当地9月1至11日，
- 第84届。
-LAST-MODIFIED:20261227T043700Z
+ 第84届。 日历仅标记开始当天，完整活动起止日期见上
+ 文。
+LAST-MODIFIED:20261227T090000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:berlin-2027@holiday-supplement-no-nine
 DTSTAMP:20261227T034500Z
 SUMMARY:柏林国际电影节
 DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270211
+SEQUENCE:1
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.berlinale.de/en/dates.html
 DESCRIPTION:德国国际电影节，主竞赛最高奖为金熊奖，关注
  国际电影文化与艺术表达。\n\n德国当地2月10至21日，第77
- 届。
-LAST-MODIFIED:20261227T043700Z
+ 届。 日历仅标记开始当天，完整活动起止日期见上文。
+LAST-MODIFIED:20261227T090000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:golden-globes-2027@holiday-supplement-no-nine
@@ -2843,43 +2908,49 @@ UID:siggraph-2027@holiday-supplement-no-nine
 DTSTAMP:20261227T034500Z
 SUMMARY:SIGGRAPH 计算机图形学大会
 DTSTART;VALUE=DATE:20270808
-DTEND;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270809
+SEQUENCE:1
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://s2027.siggraph.org/
 DESCRIPTION:ACM SIGGRAPH计算机图形学与交互技术会议，重点关
  注渲染、建模、毛发、动画与前沿研究。\n\n美国阿纳海
- 姆当地8月8至12日。
-LAST-MODIFIED:20261227T043700Z
+ 姆当地8月8至12日。 日历仅标记开始当天，完整活动起止
+ 日期见上文。
+LAST-MODIFIED:20261227T090000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:gdc-2027@holiday-supplement-no-nine
 DTSTAMP:20261227T034500Z
 SUMMARY:GDC 游戏开发者大会
 DTSTART;VALUE=DATE:20270301
-DTEND;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270302
+SEQUENCE:1
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://gdconf.com/
 DESCRIPTION:面向游戏制作人员的专业会议，内容包括美术、
  技术、工具、制作管理与商业经验。\n\n美国旧金山当地3
- 月1至4日；按更新后的四天议程。
-LAST-MODIFIED:20261227T043700Z
+ 月1至4日；按更新后的四天议程。 日历仅标记开始当天
+ ，完整活动起止日期见上文。
+LAST-MODIFIED:20261227T090000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:blizzcon-2028@holiday-supplement-no-nine
 DTSTAMP:20261227T034500Z
 SUMMARY:暴雪嘉年华 BlizzCon
 DTSTART;VALUE=DATE:20281118
-DTEND;VALUE=DATE:20281120
+DTEND;VALUE=DATE:20281119
+SEQUENCE:1
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://news.blizzard.com/en-gb/article/24315747/celebrating-2026-thank
  -you-for-an-incredible-year
 DESCRIPTION:暴雪娱乐面向玩家的活动，集中展示游戏消息、
  开发团队分享及社区内容。\n\n美国阿纳海姆当地2028年11
- 月18至19日；官方下一届为2028年，并非2027年。
-LAST-MODIFIED:20261227T043700Z
+ 月18至19日；官方下一届为2028年，并非2027年。 日历仅标
+ 记开始当天，完整活动起止日期见上文。
+LAST-MODIFIED:20261227T090000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:renri-2027@holiday-supplement-no-nine
@@ -2969,7 +3040,8 @@ UID:boluo-2027@holiday-supplement-no-nine
 DTSTAMP:20261227T034500Z
 SUMMARY:波罗诞
 DTSTART;VALUE=DATE:20270318
-DTEND;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270319
+SEQUENCE:1
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.hp.gov.cn/zjhp/msfq/content/post_8997771.html
@@ -2977,8 +3049,9 @@ DESCRIPTION:广州黄埔南海神庙的传统民俗庙会，诞期农历二
  月十一日至十三日，十三为正诞；常见民俗巡游、舞龙
  舞狮、波罗粽等。实际年度活动时间以当地公布为准。\n
  \n广州黄埔南海神庙传统诞期为农历二月十一至十三；十
- 三为正诞。实际当年庙会展期可能不同。
-LAST-MODIFIED:20261227T044300Z
+ 三为正诞。实际当年庙会展期可能不同。 日历仅标记开
+ 始当天，完整活动起止日期见上文。
+LAST-MODIFIED:20261227T090000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:renri-2028@holiday-supplement-no-nine
@@ -3068,7 +3141,8 @@ UID:boluo-2028@holiday-supplement-no-nine
 DTSTAMP:20261227T034500Z
 SUMMARY:波罗诞
 DTSTART;VALUE=DATE:20280306
-DTEND;VALUE=DATE:20280309
+DTEND;VALUE=DATE:20280307
+SEQUENCE:1
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.hp.gov.cn/zjhp/msfq/content/post_8997771.html
@@ -3076,8 +3150,9 @@ DESCRIPTION:广州黄埔南海神庙的传统民俗庙会，诞期农历二
  月十一日至十三日，十三为正诞；常见民俗巡游、舞龙
  舞狮、波罗粽等。实际年度活动时间以当地公布为准。\n
  \n广州黄埔南海神庙传统诞期为农历二月十一至十三；十
- 三为正诞。实际当年庙会展期可能不同。
-LAST-MODIFIED:20261227T044300Z
+ 三为正诞。实际当年庙会展期可能不同。 日历仅标记开
+ 始当天，完整活动起止日期见上文。
+LAST-MODIFIED:20261227T090000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:renri-2029@holiday-supplement-no-nine
@@ -3167,7 +3242,8 @@ UID:boluo-2029@holiday-supplement-no-nine
 DTSTAMP:20261227T034500Z
 SUMMARY:波罗诞
 DTSTART;VALUE=DATE:20290325
-DTEND;VALUE=DATE:20290328
+DTEND;VALUE=DATE:20290326
+SEQUENCE:1
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.hp.gov.cn/zjhp/msfq/content/post_8997771.html
@@ -3175,8 +3251,9 @@ DESCRIPTION:广州黄埔南海神庙的传统民俗庙会，诞期农历二
  月十一日至十三日，十三为正诞；常见民俗巡游、舞龙
  舞狮、波罗粽等。实际年度活动时间以当地公布为准。\n
  \n广州黄埔南海神庙传统诞期为农历二月十一至十三；十
- 三为正诞。实际当年庙会展期可能不同。
-LAST-MODIFIED:20261227T044300Z
+ 三为正诞。实际当年庙会展期可能不同。 日历仅标记开
+ 始当天，完整活动起止日期见上文。
+LAST-MODIFIED:20261227T090000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:renri-2030@holiday-supplement-no-nine
@@ -3266,7 +3343,8 @@ UID:boluo-2030@holiday-supplement-no-nine
 DTSTAMP:20261227T034500Z
 SUMMARY:波罗诞
 DTSTART;VALUE=DATE:20300314
-DTEND;VALUE=DATE:20300317
+DTEND;VALUE=DATE:20300315
+SEQUENCE:1
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.hp.gov.cn/zjhp/msfq/content/post_8997771.html
@@ -3274,7 +3352,8 @@ DESCRIPTION:广州黄埔南海神庙的传统民俗庙会，诞期农历二
  月十一日至十三日，十三为正诞；常见民俗巡游、舞龙
  舞狮、波罗粽等。实际年度活动时间以当地公布为准。\n
  \n广州黄埔南海神庙传统诞期为农历二月十一至十三；十
- 三为正诞。实际当年庙会展期可能不同。
-LAST-MODIFIED:20261227T044300Z
+ 三为正诞。实际当年庙会展期可能不同。 日历仅标记开
+ 始当天，完整活动起止日期见上文。
+LAST-MODIFIED:20261227T090000Z
 END:VEVENT
 END:VCALENDAR
