@@ -2685,6 +2685,22 @@ DESCRIPTION:美国电影艺术与科学学院年度电影奖项，设最佳
 LAST-MODIFIED:20261227T043700Z
 END:VEVENT
 BEGIN:VEVENT
+UID:tga-2027@holiday-supplement-no-nine
+DTSTAMP:20261228T000000Z
+SUMMARY:TGA 年度游戏大奖
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.youtube.com/@thegameawards/about
+DESCRIPTION:年度游戏颁奖典礼，表彰年度游戏、游戏美术、
+ 音乐及制作团队，并发布新作预告与行业消息。\n\n官方
+ 频道确认2027年12月9日直播（美国当地日期）；具体开播
+ 时刻尚未公布，北京时间通常为次日，届时以主办方公
+ 布为准。
+LAST-MODIFIED:20261228T000000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:gamescom-2027@holiday-supplement-no-nine
 DTSTAMP:20261227T034500Z
 SUMMARY:科隆游戏展 Gamescom

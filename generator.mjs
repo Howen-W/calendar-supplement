@@ -59,7 +59,7 @@ function publicEvent(id,t,start,end,source,desc,allDay=true,tentative=false){
     start=chinaStart; end=addDay(chinaStart); allDay=true;
   }
 
-  return ["BEGIN:VEVENT","UID:"+id+"@holiday-supplement-no-nine","DTSTAMP:20261227T034500Z","SUMMARY:"+t,
+  return ["BEGIN:VEVENT","UID:"+id+"@holiday-supplement-no-nine","DTSTAMP:"+(id==="tga-2027"?"20261228T000000Z":"20261227T034500Z"),"SUMMARY:"+t,
    (allDay?"DTSTART;VALUE=DATE:":"DTSTART:")+start,
    (allDay?"DTEND;VALUE=DATE:":"DTEND:")+end,
    ...(compact?["SEQUENCE:1"]:[]),"STATUS:"+(tentative?"TENTATIVE":"CONFIRMED"),"TRANSP:TRANSPARENT","URL:"+source,
@@ -67,6 +67,7 @@ function publicEvent(id,t,start,end,source,desc,allDay=true,tentative=false){
 }
 // Dates from the organizers; undated events are tracked in the page's watch list, not fabricated.
 const entertainment=[
+ ["tga-2027","TGA 年度游戏大奖","20271209","20271210","https://www.youtube.com/@thegameawards/about","官方频道确认2027年12月9日直播（美国当地日期）；具体开播时刻尚未公布，北京时间通常为次日，届时以主办方公布为准。"],
  ["gamescom-2027","科隆游戏展 Gamescom","20270823","20270830","https://www.gamescom.global/en","德国科隆举行。8月23至24日为开发者活动，25日商务媒体日，26至29日公众展。"],
  ["gamescom-onl-2027","科隆游戏展开幕之夜 ONL","20270824","20270825","https://www.gamescom.global/en/program/onl","8月24日德国当地晚间举行；北京时间通常为25日凌晨，具体时间待公布。"],
  ["tgs-2027","东京电玩展 TGS","20270916","20270921","https://www.tgs.cesa.or.jp/2026/en","日本当地9月16至20日；主办方公布的暂定展期。",true,true],
@@ -86,7 +87,6 @@ const entertainment=[
  ["blizzcon-2028","暴雪嘉年华 BlizzCon","20281118","20281120","https://news.blizzard.com/en-gb/article/24315747/celebrating-2026-thank-you-for-an-incredible-year","美国阿纳海姆当地2028年11月18至19日；官方下一届为2028年，并非2027年。"]
 ];
 const awaiting=[
- ["TGA 年度游戏大奖","2027年确切日期待官方发布","https://thegameawards.com/"],
  ["夏日游戏节 Summer Game Fest","2027年确切日期待官方发布","https://www.summergamefest.com/"],
  ["Steam 秋季／冬季特卖、后续新品节","具体日期待公布；2027年2月新品节已取消","https://partner.steamgames.com/doc/marketing/upcoming_events"],
  ["上海国际电影节","2027年6月举行，具体日程待公布","https://www.siff.com/"],
@@ -141,6 +141,7 @@ const descriptions={
  "昂西国际动画电影节":"法国昂西举办的国际动画电影节，展映动画长短片、剧集及实验作品，并交流动画制作与发行。",
  "第99届奥斯卡颁奖":"美国电影艺术与科学学院年度电影奖项，设最佳影片、动画长片、视觉效果等类别。",
  "第100届奥斯卡颁奖":"美国电影艺术与科学学院年度电影奖项，设最佳影片、动画长片、视觉效果等类别。",
+ "TGA 年度游戏大奖":"年度游戏颁奖典礼，表彰年度游戏、游戏美术、音乐及制作团队，并发布新作预告与行业消息。",
  "科隆游戏展 Gamescom":"欧洲大型游戏行业展会，展示新作、试玩、开发者交流和行业趋势。",
  "科隆游戏展开幕之夜 ONL":"Gamescom重要线上发布会，集中展示新游戏预告、首发消息与开发团队动态。",
  "东京电玩展 TGS":"日本大型游戏产业展会，集中展示主机、移动游戏、独立游戏和日本游戏文化。",
@@ -184,7 +185,7 @@ function annotateEvent(b){
  out=out.replace(/^LAST-MODIFIED(?:;[^:]*)?:.*\n?/gm,"");
  // Add a stable UTC creation stamp only to inherited records that lack it.
  if(!/^DTSTAMP(?:;[^:]*)?:/m.test(out))out=out.replace(/\nEND:VEVENT$/,"\nDTSTAMP:20261227T085400Z\nEND:VEVENT");
- return out.replace(/\nEND:VEVENT$/,"\nDESCRIPTION:"+icsEscape(intro)+tail+"\nLAST-MODIFIED:"+(/^SEQUENCE:1$/m.test(out)?"20261227T090000Z":nine(t)?"20261227T052600Z":traditionMeta.some(x=>x[1]===t)?"20261227T044300Z":"20261227T043700Z")+"\nEND:VEVENT");
+ return out.replace(/\nEND:VEVENT$/,"\nDESCRIPTION:"+icsEscape(intro)+tail+"\nLAST-MODIFIED:"+(t==="TGA 年度游戏大奖"?"20261228T000000Z":/^SEQUENCE:1$/m.test(out)?"20261227T090000Z":nine(t)?"20261227T052600Z":traditionMeta.some(x=>x[1]===t)?"20261227T044300Z":"20261227T043700Z")+"\nEND:VEVENT");
 }
 function foldIcs(s){
  // RFC 5545: fold lines at 75 UTF-8 octets (no split of code points).
